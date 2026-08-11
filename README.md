@@ -1,16 +1,59 @@
-# React + Vite
+# AudioBooks
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Um player de audiobook interativo e responsivo desenvolvido com **ReactJS** como um projeto para consolidar os conceitos da biblioteca.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Sobre o Projeto
 
-## React Compiler
+O **AudioBooks** reproduz 10 capítulos do livro *"Memórias Póstumas de Brás Cubas"*, permitindo ao usuário alternar entre os capítulos, pausar, dar play, escolher ,avançar ou retroceder 15 segundos e navegar pela lista de capítulos.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## Tecnologias Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **React**: Biblioteca principal para a criação da interface do usuário baseada em componentes.
+
+- **JavaScript**: Lógica de manipulação de áudio.
+
+---
+
+## Funcionalidades
+
+- **Play / Pause**: Controle intuitivo de execução do áudio do capítulo atual.
+- **Avançar e Voltar**: Botões dedicados para alternar para o capítulo seguinte ou anterior.
+- **Seleção Direta de Capítulo**: Lista de faixas interativa onde o usuário pode clicar em qualquer capítulo para iniciar a reprodução imediata.
+- **Sincronização de Estado**: Atualização automática da interface informando qual capítulo está tocando no momento.
+- **Seleção de minutagem**: Altera a posição da reprodução através da barra de progresso.
+
+---
+
+## Como Executar o Projeto
+
+### Pré-Requisitos
+
+- Node.js
+- npm
+### Instalação
+
+1. **Clonar o repositório:**
+  ```bash
+   git clone https://github.com/arnaldomartinsq/AudioBooks.git
+  ```
+
+2. **Entrar na pasta:**
+  ```bash
+  cd AudioBooks
+  ```
+
+3. **Instalar as dependências:**
+  ```bash
+  npm install
+  ```
+
+4. **Iniciar o servidor de desenvolvimento:**
+  ```bash
+  npm run dev
+  ```
+
+5. **Acessar a URL fornecida pelo Vite no terminal.**
