@@ -6,7 +6,7 @@ Um player de audiobook interativo e responsivo desenvolvido com **ReactJS** como
 
 ## Sobre o Projeto
 
-O **AudioBooks** reproduz 10 capítulos do livro *"Memórias Póstumas de Brás Cubas"*, permitindo ao usuário alternar entre os capítulos, pausar, dar play, escolher ,avançar ou retroceder 15 segundos e navegar pela lista de capítulos.
+O **AudioBooks** reproduz 10 capítulos do livro *"Memórias Póstumas de Brás Cubas"*, permitindo ao usuário alternar entre os capítulos, pausar, dar play,avançar ou retroceder 15 segundos e navegar pela lista de capítulos.
 
 ---
 
